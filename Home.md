@@ -1,4 +1,4 @@
-# [NATIVE  DEVICE  FEATURE](https://docs.expo.io/versions/latest/)
+# [Native Device Feature](https://docs.expo.io/versions/latest/)
 
 
 ## `ImagePicker`
