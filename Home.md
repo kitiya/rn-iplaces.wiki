@@ -1,5 +1,5 @@
-# NATIVE DEVICE FEATURE
-* [API Reference](https://docs.expo.io/versions/latest/)
+# [NATIVE  DEVICE  FEATURE](https://docs.expo.io/versions/latest/)
+
 
 ## `ImagePicker`
 [`expo-image-picker`](https://docs.expo.io/versions/v38.0.0/sdk/imagepicker/) provides access to the system's UI for selecting images and videos from the phone's library or taking a photo with the camera.
