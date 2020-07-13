@@ -25,3 +25,14 @@ $ expo install expo-permissions
 ```
 $ expo install expo-camera
 ```
+
+
+## `FileSystem`
+[`expo-file-system`](https://docs.expo.io/versions/v38.0.0/sdk/filesystem/) provides access to a file system stored locally on the device. Within the Expo client, each app has a separate file system and has no access to the file system of other Expo apps.
+
+### Installation
+```
+$ expo install expo-file-system
+```
+
+
