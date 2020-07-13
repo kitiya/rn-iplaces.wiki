@@ -36,3 +36,10 @@ $ expo install expo-file-system
 ```
 
 
+## `SQLLite`
+[expo-sqlite](https://docs.expo.io/versions/v38.0.0/sdk/sqlite/) gives your app access to a database that can be queried through a [WebSQL](https://www.w3.org/TR/webdatabase/)-like API. The database is persisted across restarts of your app.
+
+### Installation
+```
+$ expo install expo-file-system
+```
