@@ -59,3 +59,21 @@ $ expo install expo-location
 ```
 $ expo install react-native-maps
 ```
+
+
+# Google API
+## `Geocoding API`
+The [Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) is a service that provides geocoding and reverse geocoding of addresses.
+
+* **Geocoding** is the process of converting addresses (like a street address) into geographic coordinates (like latitude and longitude), which you can use to place markers on a map, or position the map.
+
+``` js
+const response = await fetch("https://maps.googleapis.com/maps/api/geocode/json?address=1600+Amphitheatre+Parkway,+Mountain+View,+CA&key=YOUR_API_KEY");
+```
+
+* **Reverse geocoding** is the process of converting geographic coordinates into a human-readable address.
+
+``` js
+const response = await fetch("https://maps.googleapis.com/maps/api/geocode/json?latlng=40.714224,-73.961452&key=YOUR_API_KEY");
+```
+
