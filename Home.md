@@ -51,3 +51,11 @@ $ expo install expo-file-system
 ```
 $ expo install expo-location
 ```
+
+
+## `MapView`
+[`react-native-maps`](https://docs.expo.io/versions/latest/sdk/map-view/) provides a Map component that uses Apple Maps or Google Maps on iOS and Google Maps on Android.
+
+```
+$ expo install react-native-maps
+```
